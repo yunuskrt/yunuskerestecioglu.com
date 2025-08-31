@@ -3,7 +3,7 @@ import Profile from '@/components/profile/Profile'
 const About = () => <div>About Component</div>
 const Work = () => <div>Work Component</div>
 const Projects = () => <div>Projects Component</div>
-const Contact = () => <div>Contact Component</div>
+import Contact from '@/components/contact/Contact'
 
 const Home = () => {
 	return (
