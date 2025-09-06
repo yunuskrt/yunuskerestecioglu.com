@@ -1,6 +1,6 @@
 import React from 'react'
 import Profile from '@/components/profile/Profile'
-const About = () => <div>About Component</div>
+import About from '@/components/about/About'
 const Work = () => <div>Work Component</div>
 const Projects = () => <div>Projects Component</div>
 import Contact from '@/components/contact/Contact'

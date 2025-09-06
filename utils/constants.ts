@@ -38,7 +38,6 @@ export const headerNavItems = [
 import { FaLinkedin, FaGithub, FaSpotify } from 'react-icons/fa'
 import { SiLeetcode } from 'react-icons/si'
 import { FaLetterboxd } from 'react-icons/fa6'
-
 export const socialIcons = [
 	{
 		icon: FaLinkedin,
@@ -50,5 +49,101 @@ export const socialIcons = [
 	{
 		icon: FaSpotify,
 		link: 'https://open.spotify.com/user/r9xmlh7mrnvsmbf2q25q4lkfc',
+	},
+]
+
+// Education
+import { GiOpenBook } from 'react-icons/gi'
+import { FaUniversity, FaPlaneDeparture } from 'react-icons/fa'
+export const educationData = [
+	{
+		id: 1,
+		icon: FaUniversity,
+		title: 'Sabanci University',
+		subtitle: 'BSc in Computer Science and Engineering',
+		date: 'Sep 2019 - Jun 2024',
+		url: 'https://www.sabanciuniv.edu/en',
+	},
+	{
+		id: 2,
+		icon: FaPlaneDeparture,
+		title: 'Université Claude Bernard Lyon I',
+		subtitle: 'Erasmus+ in Computer Science and Engineering',
+		date: 'Sep 2014 - Jun 2019',
+		url: 'https://www.univ-lyon1.fr/',
+	},
+	{
+		id: 3,
+		icon: GiOpenBook,
+		title: 'Sainté Pulchérie',
+		subtitle: 'High School Diploma',
+		date: 'Sep 2014 - Jun 2019',
+		url: 'https://www.sp.k12.tr',
+	},
+]
+
+// Skills
+import { FaServer, FaDatabase, FaMobile, FaLanguage } from 'react-icons/fa'
+import { MdInterests } from 'react-icons/md'
+import { RiLayoutMasonryLine } from 'react-icons/ri'
+export const skillsData = [
+	{
+		id: 1,
+		icon: RiLayoutMasonryLine,
+		title: 'Frontend Development',
+		skills: [
+			'React',
+			'Next.js',
+			'Vue.js',
+			'JavaScript',
+			'TypeScript',
+			'HTML',
+			'CSS',
+		],
+	},
+	{
+		id: 2,
+		icon: FaServer,
+		title: 'Backend Development',
+		skills: [
+			'Node.js',
+			'Express',
+			'Spring Boot',
+			'MongoDB',
+			'SQL',
+			'Flask',
+			'Firebase',
+			'PHP',
+		],
+	},
+	{
+		id: 3,
+		icon: FaDatabase,
+		title: 'Database',
+		skills: ['MongoDB', 'MySQL', 'PostgreSQL', 'Firebase'],
+	},
+	{
+		id: 4,
+		icon: FaMobile,
+		title: 'Mobile Development',
+		skills: ['React Native', 'Flutter'],
+	},
+	{
+		id: 5,
+		icon: FaLanguage,
+		title: 'Languages',
+		skills: ['Turkish', 'English', 'French'],
+	},
+	{
+		id: 6,
+		icon: MdInterests,
+		title: 'Interests',
+		skills: [
+			'Software Architecture',
+			'Data Engineering',
+			'Movies',
+			'Music',
+			'LEGO',
+		],
 	},
 ]
