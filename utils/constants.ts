@@ -83,13 +83,9 @@ export const educationData = [
 ]
 
 // Skills
-import { FaServer, FaDatabase, FaMobile, FaLanguage } from 'react-icons/fa'
-import { MdInterests } from 'react-icons/md'
-import { RiLayoutMasonryLine } from 'react-icons/ri'
 export const skillsData = [
 	{
 		id: 1,
-		icon: RiLayoutMasonryLine,
 		title: 'Frontend Development',
 		skills: [
 			'React',
@@ -103,7 +99,6 @@ export const skillsData = [
 	},
 	{
 		id: 2,
-		icon: FaServer,
 		title: 'Backend Development',
 		skills: [
 			'Node.js',
@@ -118,25 +113,21 @@ export const skillsData = [
 	},
 	{
 		id: 3,
-		icon: FaDatabase,
 		title: 'Database',
 		skills: ['MongoDB', 'MySQL', 'PostgreSQL', 'Firebase'],
 	},
 	{
 		id: 4,
-		icon: FaMobile,
 		title: 'Mobile Development',
 		skills: ['React Native', 'Flutter'],
 	},
 	{
 		id: 5,
-		icon: FaLanguage,
 		title: 'Languages',
 		skills: ['Turkish', 'English', 'French'],
 	},
 	{
 		id: 6,
-		icon: MdInterests,
 		title: 'Interests',
 		skills: [
 			'Software Architecture',
@@ -145,5 +136,38 @@ export const skillsData = [
 			'Music',
 			'LEGO',
 		],
+	},
+]
+
+// Work
+export const workData = [
+	{
+		date: 'Jun 2022 – Aug 2022',
+		company: 'SabanciDX',
+		role: 'Software Engineer',
+		context: 'Internship',
+		desc: 'Worked on internal dashboards, improved UI with React & Tailwind.',
+		url: 'https://www.sabancidx.com/',
+		keywords: ['.NET Core', 'Swagger', 'Figma'],
+	},
+
+	{
+		date: 'Sep 2023 – May 2024',
+		company: 'Siemens',
+		role: 'Full-stack Developer',
+		context: 'Part-time',
+		desc: 'Developed automation solutions, collaborated with cross-functional teams.',
+		url: 'https://www.siemens.com/',
+		keywords: ['Php', 'HTML', 'CSS', 'JavaScript', 'jQuery', 'MySQL', 'Python'],
+	},
+
+	{
+		date: 'Dec 2024 – Present',
+		company: 'Improva',
+		role: 'Technical Consultant',
+		context: 'Full-time',
+		desc: 'Focusing on scalable SaaS applications using Next.js & Node.js.',
+		url: 'https://www.improva.com.tr/en/',
+		keywords: ['SAP BTP', 'JavaScript', 'Cloud Integration'],
 	},
 ]
