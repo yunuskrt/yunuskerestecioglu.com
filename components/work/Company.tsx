@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { WorkType } from '@/utils/types'
 import { FaCheckCircle } from 'react-icons/fa'
+import { BsArrowUp } from 'react-icons/bs'
 type Props = {
 	job: WorkType
 	index: number
@@ -68,6 +69,10 @@ const Company = ({ job, index, total, isHorizontal }: Props) => {
 									</span>
 								))}
 							</div>
+							<span className='group cursor-pointer text-sm text-violet-600 hover:text-black transition-colors duration-300 mt-auto flex justify-end items-center'>
+								See More
+								<BsArrowUp className='inline-block ms-1 transition-transform duration-300 group-hover:-translate-y-1' />
+							</span>
 						</div>
 					</div>
 				</div>

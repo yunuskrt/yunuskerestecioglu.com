@@ -2,7 +2,7 @@ import React from 'react'
 import Profile from '@/components/profile/Profile'
 import About from '@/components/about/About'
 import Work from '@/components/work/Work'
-const Projects = () => <div>Projects Component</div>
+import Projects from '@/components/projects/Projects'
 import Contact from '@/components/contact/Contact'
 
 const Home = () => {

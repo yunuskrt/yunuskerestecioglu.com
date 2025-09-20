@@ -6,16 +6,6 @@ export type AddressType = {
 	description: string
 }
 
-import { StaticImageData } from 'next/image'
-export type BlogType = {
-	id: number
-	image: StaticImageData
-	date: string
-	comments: number
-	title: string
-	link: string
-}
-
 export type EducationType = {
 	id: number
 	title: string
@@ -39,4 +29,13 @@ export type WorkType = {
 	desc: string
 	url: string
 	keywords: string[]
+}
+
+export type ProjectType = {
+	title: string
+	date: string
+	keywords: string[]
+	description: string
+	overview: string
+	links: { label: string; url: string }[]
 }
