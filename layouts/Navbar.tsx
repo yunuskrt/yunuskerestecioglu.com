@@ -81,8 +81,8 @@ const NavBar = ({}: Props) => {
 					</div>
 
 					<Link
-						href='#introduction'
-						to={`introduction`}
+						href='#home'
+						to='home'
 						smooth={true}
 						duration={900}
 						className='flex items-center border-0 lg:max-xxl:ps-5'

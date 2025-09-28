@@ -1,8 +1,9 @@
 import React from 'react'
 import Image from 'next/image'
-
+import { Link } from 'react-scroll'
 /* Footer navLinks */
 import { footerNavItems } from '@/utils/constants'
+
 const copyrightYear = new Date().getFullYear()
 
 type Props = {}
@@ -24,14 +25,18 @@ const Footer = ({}: Props) => {
 				</a>
 				<div className='mx-7 max-md:my-7 text-center'>
 					{footerNavItems.map((item) => (
-						<a
+						<Link
 							key={item.id}
 							className='mx-2 group inline-block relative w-fit text-[12px] sm:text-[16px]'
 							href={`#${item.url.toLowerCase()}`}
+							to={item.url.toLowerCase()}
+							smooth={true}
+							duration={500}
+							offset={-70}
 						>
 							{item.name}
 							<span className='absolute left-0 bottom-0 h-0.5 w-full bg-white scale-x-0 duration-300 group-hover:scale-x-100'></span>
-						</a>
+						</Link>
 					))}
 				</div>
 				<p className='text-[12px] sm:text-[16px]'>

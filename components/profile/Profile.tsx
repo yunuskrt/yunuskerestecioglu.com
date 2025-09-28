@@ -1,6 +1,7 @@
 import React from 'react'
 import Image from 'next/image'
 import { FaDownload } from 'react-icons/fa6'
+import { Link } from 'react-scroll'
 
 import profilePhoto from '@/public/images/profile_photo.jpeg'
 import SocialMedia from '@/components/socialMedia/SocialMedia'
@@ -13,7 +14,6 @@ const Profile = ({}: Props) => {
 			id='home'
 		>
 			<div className='flex max-md:flex-col justify-between items-center gap-6'>
-				{/* Profile image */}
 				<div className='xxl:max-w-106 w-auto h-auto xxl:max-h-126'>
 					<div className='max-w-106 h-117 object-fill overflow-hidden rounded-xl'>
 						<Image
@@ -22,7 +22,7 @@ const Profile = ({}: Props) => {
 							alt=''
 						/>
 					</div>
-					{/* Social media section */}
+
 					<div className='relative bottom-9'>
 						<div className='flex justify-center'>
 							<div className='px-6 max-w-66 py-3 z-50 text-center bg-white rounded-[4px] center shadow-2xl drop-shadow-2xl shadow-white'>
@@ -31,7 +31,7 @@ const Profile = ({}: Props) => {
 						</div>
 					</div>
 				</div>
-				{/* Profile text */}
+
 				<div className='max-sm:w-full w-[33rem]'>
 					<p className='text-3xl xxs:text-4xl sm:max-xl:text-5xl xl:text-6xl font-semibold w-full'>
 						Hello, I’m
@@ -44,15 +44,22 @@ const Profile = ({}: Props) => {
 						<span className='bg-highlight'>Full-stack Developer</span> based in
 						Istanbul, Turkey. I love building applications.
 					</p>
-					<a
+					<Link
 						className='btn xxs:btn-lg px-6 max-xs:px-2 xxs:py-3 btn-primary text-xs xxs:text-[14px] sm:text-[16px]'
-						href='#!'
+						href='#projects'
+						to='projects'
+						smooth={true}
+						duration={1000}
+						spy={true}
+						offset={-140}
 					>
 						My Projects
-					</a>
+					</Link>
 					<a
-						className={`btn xxs:btn-lg px-6 max-xs:px-2 xxs:py-3 hover:border-picto-primary bg-white duration-300 transition-all hover:text-picto-primary  ms-4 text-xs xxs:text-[14px] sm:text-[16px]`}
-						href='#!'
+						href='/ykerestecioglu_cv.pdf'
+						target='_blank'
+						rel='noreferrer'
+						className='btn xxs:btn-lg px-6 max-xs:px-2 xxs:py-3 hover:border-picto-primary bg-white duration-300 transition-all hover:text-picto-primary  ms-4 text-xs xxs:text-[14px] sm:text-[16px]'
 					>
 						<FaDownload /> Download CV
 					</a>
