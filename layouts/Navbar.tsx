@@ -88,7 +88,7 @@ const NavBar = ({}: Props) => {
 						className='flex items-center border-0 lg:max-xxl:ps-5'
 					>
 						<Image src={logo} width={50} height={50} alt='Logo' />
-						<p className='text-2xl sm:text-[32px] my-auto ms-[12px] font-semibold'>
+						<p className='text-sm xs:text-lg sm:text-[32px] my-auto ms-[12px] font-semibold'>
 							yunuskerestecioglu
 						</p>
 					</Link>

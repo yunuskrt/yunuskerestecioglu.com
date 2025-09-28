@@ -8,7 +8,7 @@ const copyrightYear = new Date().getFullYear()
 type Props = {}
 const Footer = ({}: Props) => {
 	return (
-		<div className='pt-25 md:pt-40 content max-2xl:px-3'>
+		<div className='pt-25 md:pt-35 pb-15 md:pb-25 content max-2xl:px-3'>
 			<div className='flex max-md:flex-col justify-between mx-0 items-center h-full w-full text-neutral-200'>
 				<a href='#' className='flex items-center border-0'>
 					<Image
@@ -35,7 +35,7 @@ const Footer = ({}: Props) => {
 					))}
 				</div>
 				<p className='text-[12px] sm:text-[16px]'>
-					&copy; {copyrightYear} Yunus Kerestecioglu.
+					&copy; {copyrightYear} Yunus Kerestecioglu
 				</p>
 			</div>
 		</div>

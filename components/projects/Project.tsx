@@ -15,7 +15,7 @@ const Project = ({ project }: Props) => {
 	const modalRef = useRef<HTMLDialogElement>(null)
 
 	return (
-		<div className='p-6 overflow-hidden rounded-lg border border-gray-100 hover:shadow-2xl bg-white shadow-gray-300 transition-all duration-300 h-[275px] flex flex-col'>
+		<div className='p-6 overflow-hidden rounded-lg border border-gray-100 hover:shadow-2xl bg-white shadow-gray-300 transition-all duration-300 h-[325px] flex flex-col'>
 			{/* title */}
 			<span className='card-title text-violet-600 group inline-block relative w-fit'>
 				{project.title}

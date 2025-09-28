@@ -17,7 +17,7 @@ const About = ({}: Props) => {
 			</div>
 			<div className='content grid xl:grid-cols-2 xl:items-center gap-12 px-2 py-8 max-xxl:px-4'>
 				{/* Timeline */}
-				<div className='max-w-lg '>
+				<div className='max-w-lg mx-auto w-full'>
 					<ul className='timeline timeline-snap-icon timeline-compact timeline-vertical '>
 						{educationData.map((edu, index) => (
 							<Education

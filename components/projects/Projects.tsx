@@ -10,7 +10,7 @@ const custom_breakpoints = {
 		slidesPerView: 2,
 		spaceBetween: 15,
 	},
-	768: {
+	845: {
 		slidesPerView: 3,
 		spaceBetween: 15,
 	},
