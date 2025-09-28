@@ -147,6 +147,11 @@ export const workData = [
 		role: 'Software Engineer',
 		context: 'Internship',
 		desc: 'Built real-time fleet tracking capabilities by implementing .NET REST APIs with full test coverage and creating user interface designs in Figma.',
+		contributions: [
+			'Collaborated real-time fleet tracking features for a major Turkish energy firm’s vehicle operations.',
+			'REST API with full CRUD support and unit test coverage.',
+			'UI design and wireframes.',
+		],
 		url: 'https://www.sabancidx.com/',
 		keywords: [
 			'.NET Core',
@@ -164,8 +169,23 @@ export const workData = [
 		role: 'Full-stack Developer',
 		context: 'Part-time',
 		desc: 'Delivered digital transformation solutions by building modular enterprise web applications, data pipelines, monitoring tools that optimized factory operations and reduced manual work.',
+		contributions: [
+			'Part of the digital transformation team delivering a modular enterprise system that digitalized factory operations.',
+			'Implemented both user interfaces and backend services.',
+			'Production monitoring, error tracking and performance logging.',
+			'Automated document read/write tasks with data pipelines.',
+		],
 		url: 'https://www.siemens.com/',
-		keywords: ['Php', 'HTML', 'CSS', 'JavaScript', 'jQuery', 'MySQL', 'Python'],
+		keywords: [
+			'Php',
+			'HTML',
+			'CSS',
+			'JavaScript',
+			'jQuery',
+			'MySQL',
+			'Python',
+			'Datadog',
+		],
 	},
 
 	{
@@ -174,6 +194,13 @@ export const workData = [
 		role: 'Technical Consultant',
 		context: 'Full-time',
 		desc: 'Built and managed multi-environment cloud integrations, enabling smooth connectivity, user identity propagation, and access management across BTP, on-premise, and cloud systems.',
+		contributions: [
+			'Configured multi-environment cloud infrastructure, including service instances, destinations, and authentication flow.',
+			'Integrated on-premise and cloud systems via HTTP and RFC protocols.',
+			'User identity propagation, transporting the logged-in user’s email from Cloud to on-premise backend services.',
+			'Managed user roles and access control across subaccounts in BTP Cloud environment using role collections and IAS identity services.',
+			'Maintained technical specifications and documentation.',
+		],
 		url: 'https://www.improva.com.tr/en/',
 		keywords: [
 			'SAP BTP',

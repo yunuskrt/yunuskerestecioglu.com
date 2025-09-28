@@ -1,6 +1,7 @@
-import React from 'react'
+import React, { useRef } from 'react'
 import { ProjectType } from '@/utils/types'
 import { BsArrowUp } from 'react-icons/bs'
+import ProjectModal from './ProjectModal'
 
 type Props = {
 	project: ProjectType
@@ -10,6 +11,8 @@ const Project = ({ project }: Props) => {
 	const maxKeywords = 4
 	const keywordsToShow = project.keywords.slice(0, maxKeywords)
 	const remaining = project.keywords.length - maxKeywords
+
+	const modalRef = useRef<HTMLDialogElement>(null)
 
 	return (
 		<div className='p-6 overflow-hidden rounded-lg border border-gray-100 hover:shadow-2xl bg-white shadow-gray-300 transition-all duration-300 h-[275px] flex flex-col'>
@@ -81,10 +84,16 @@ const Project = ({ project }: Props) => {
 							</div>
 						) : null}
 					</div>
-					<span className='group cursor-pointer text-sm text-violet-600 hover:text-black transition-colors duration-300'>
+					<span
+						className='group cursor-pointer text-sm text-violet-600 hover:text-black transition-colors duration-300'
+						onClick={() => {
+							modalRef.current?.showModal()
+						}}
+					>
 						See More
 						<BsArrowUp className='inline-block ms-1 transition-transform duration-300 group-hover:-translate-y-1' />
 					</span>
+					<ProjectModal project={project} ref={modalRef} />
 				</div>
 			</div>
 		</div>

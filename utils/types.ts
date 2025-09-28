@@ -27,6 +27,7 @@ export type WorkType = {
 	role: string
 	context: string
 	desc: string
+	contributions: string[]
 	url: string
 	keywords: string[]
 }

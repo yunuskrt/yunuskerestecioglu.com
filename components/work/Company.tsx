@@ -1,7 +1,9 @@
-import React, { useState } from 'react'
+import React, { useState, useRef } from 'react'
 import { WorkType } from '@/utils/types'
 import { FaCheckCircle } from 'react-icons/fa'
 import { BsArrowUp } from 'react-icons/bs'
+import CompanyModal from './CompanyModal'
+
 type Props = {
 	job: WorkType
 	index: number
@@ -11,6 +13,7 @@ type Props = {
 
 const Company = ({ job, index, total, isHorizontal }: Props) => {
 	const [hover, setHover] = useState(false)
+	const modalRef = useRef<HTMLDialogElement>(null)
 	return (
 		<li
 			className={isHorizontal ? 'flex-1' : ''}
@@ -69,10 +72,18 @@ const Company = ({ job, index, total, isHorizontal }: Props) => {
 									</span>
 								))}
 							</div>
-							<span className='group cursor-pointer text-sm text-violet-600 hover:text-black transition-colors duration-300 mt-auto flex justify-end items-center'>
-								See More
-								<BsArrowUp className='inline-block ms-1 transition-transform duration-300 group-hover:-translate-y-1' />
-							</span>
+							<div>
+								<span
+									className='group cursor-pointer text-sm text-violet-600 hover:text-black transition-colors duration-300 mt-auto flex justify-end items-center'
+									onClick={() => {
+										modalRef.current?.showModal()
+									}}
+								>
+									See More
+									<BsArrowUp className='inline-block ms-1 transition-transform duration-300 group-hover:-translate-y-1' />
+								</span>
+								<CompanyModal job={job} ref={modalRef} />
+							</div>
 						</div>
 					</div>
 				</div>
