@@ -1,4 +1,5 @@
-import React from 'react'
+import React, { useState } from 'react'
+import axios from 'axios'
 import { VscSend } from 'react-icons/vsc'
 
 const commonClass =
@@ -6,46 +7,111 @@ const commonClass =
 
 type Props = {}
 const Form = ({}: Props) => {
+	const [toast, setToast] = useState<{
+		show: boolean
+		type: 'success' | 'error' | ''
+		message: string
+	}>({
+		show: false,
+		type: '',
+		message: '',
+	})
+	const alertToast = (type: 'success' | 'error' | '', message: string) => {
+		setToast({ show: true, type, message })
+
+		setTimeout(() => {
+			setToast({ show: false, type: '', message: '' })
+		}, 4000)
+	}
+	const [loading, setLoading] = useState(false)
 	return (
 		<div className='mx-2 mt-4 md:mt-0 md:mx-0'>
-			<form className='flex flex-col gap-5 mt-6'>
+			<form
+				className='flex flex-col gap-5 mt-6'
+				onSubmit={async (e) => {
+					// prevent refresh
+					e.preventDefault()
+					// get form data
+					const form = e.currentTarget // event.target kaydediliyor
+					const formData = new FormData(form)
+					const contactData = Object.fromEntries(formData.entries())
+					// send mail
+					try {
+						setLoading(true)
+						await axios.post('/api/v1/mail', contactData)
+						// show success alert
+						alertToast('success', 'Message sent successfully!')
+					} catch (error) {
+						// show error alert
+						alertToast(
+							'error',
+							'Failed to send message. Please try again later.'
+						)
+					} finally {
+						setLoading(false)
+					}
+					// reset form
+					form.reset()
+				}}
+			>
 				<input
+					name='name'
 					type='text'
 					placeholder='Name*'
 					className={`${commonClass}`}
 					required
 				/>
 				<input
+					name='email'
 					type='email'
 					placeholder='Email*'
 					className={`${commonClass}`}
 					required
 				/>
 				<input
+					name='location'
 					type='text'
 					placeholder='Location*'
 					className={`${commonClass}`}
 					required
 				/>
 				<input
+					name='subject'
 					type='text'
 					placeholder='Subject*'
 					className={`${commonClass}`}
 					required
 				/>
-				<input
-					type='text'
+				<textarea
+					rows={4}
+					name='message'
 					placeholder='Message*'
 					className={`${commonClass}`}
 					required
 				/>
 				<button
 					type='submit'
-					className='btn gap-3 max-lg:mx-auto btn-primary rounded-sm mt-5 text-[13px] md:text-[16px] w-fit font-semibold lg:mt-12.5 p-2 md:px-4'
+					className={`btn gap-3 max-lg:mx-auto ${
+						loading ? 'btn-disabled' : 'btn-primary'
+					} rounded-sm mt-5 text-[13px] md:text-[16px] w-fit font-semibold lg:mt-12.5 p-2 md:px-4`}
+					disabled={loading}
 				>
 					Submit <VscSend />
 				</button>
 			</form>
+			{toast.show && (
+				<div className={`toast toast-end`}>
+					{toast.type === 'success' ? (
+						<div className={`alert alert-success p-5`}>
+							<span>{toast.message}</span>
+						</div>
+					) : (
+						<div className={`alert alert-error p-5`}>
+							<span>{toast.message}</span>
+						</div>
+					)}
+				</div>
+			)}
 		</div>
 	)
 }
