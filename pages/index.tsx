@@ -8,16 +8,16 @@ import Contact from '@/components/contact/Contact'
 const Home = () => {
 	return (
 		<div className='relative'>
-			<div className='introduction-profile-background'>
+			<div className='bg-introduction-profile'>
 				<div className='content'>
 					<Profile />
 				</div>
 			</div>
-			<div className='bg-soft-white pt-30'>
+			<div className='bg-hover-color pt-30'>
 				<About />
 			</div>
 			<Work />
-			<div className='projects-background'>
+			<div className='bg-projects'>
 				<Projects />
 			</div>
 			<Contact />

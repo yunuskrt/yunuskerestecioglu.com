@@ -24,8 +24,8 @@ const Projects = ({}: Props) => {
 	return (
 		<div className='content py-25 px-2 relative' id='projects'>
 			<div className='max-w-135 text-center mx-auto pb-17.5'>
-				<p className='section-title pb-6'>Projects</p>
-				<p className='text-xs xs:text-[16px] md:text-lg text-gray-400'>
+				<p className='section-title'>Projects</p>
+				<p className='text-xs xs:text-[16px] md:text-lg text-info-color'>
 					Here are some of my recent projects showcasing my skills and
 					experience.
 				</p>

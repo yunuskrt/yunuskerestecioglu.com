@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
-import logo from '../public/logo.png'
+import Logo from './Logo'
 import { Link } from 'react-scroll'
-import Image from 'next/image'
 
 import { headerNavItems } from '@/utils/constants'
 
@@ -20,11 +19,8 @@ const menu = headerNavItems.map((item) => (
 			duration={1000}
 			spy={true}
 			offset={-140}
-			activeStyle={{
-				backgroundColor: '#9929fb',
-				color: 'white',
-			}}
-			className={`hover:text-picto-primary px-5 py-3 mx-1`}
+			className={`hover:text-secondary-color px-5 py-3 mx-1`}
+			activeClass='bg-primary-color text-white'
 		>
 			{item.name}
 		</Link>
@@ -49,7 +45,7 @@ const NavBar = ({}: Props) => {
 		<div
 			className={`sticky top-0 ${
 				position > 50
-					? 'bg-soft-white border-b border-gray-300'
+					? 'bg-hover-color border-b border-shadow-color'
 					: 'bg-white border-white'
 			} z-50 transition-all duration-1000`}
 		>
@@ -87,7 +83,7 @@ const NavBar = ({}: Props) => {
 						duration={900}
 						className='flex items-center border-0 lg:max-xxl:ps-5'
 					>
-						<Image src={logo} width={50} height={50} alt='Logo' />
+						<Logo width={50} height={50} className='rounded-lg' />
 						<p className='text-sm xs:text-lg sm:text-[32px] my-auto ms-[12px] font-semibold'>
 							yunuskerestecioglu
 						</p>

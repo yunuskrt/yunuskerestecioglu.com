@@ -8,9 +8,9 @@ const About = ({}: Props) => {
 	return (
 		<section className=' overflow-x-scroll' id='about'>
 			<div className='max-w-screen-md mx-auto text-center px-4'>
-				<h2 className='text-4xl font-bold mb-4'>About</h2>
+				<h2 className='section-title'>About</h2>
 
-				<p className='text-lg text-gray-400'>
+				<p className='text-lg text-info-color'>
 					My educational background and the technical skills I've acquired over
 					the years.
 				</p>

@@ -16,9 +16,7 @@ const Contact = ({}: Props) => {
 				<div className='flex flex-col-reverse lg:gap-5 xl:gap-25.75 lg:flex-row justify-between'>
 					<div>
 						<div>
-							<p className='text-[35px] max-lg:hidden font-semibold text-nowrap text-[#132238]'>
-								Contact with me
-							</p>
+							<p className='max-lg:hidden section-title'>Contact with me</p>
 						</div>
 						<div className='my-8.75 sm:max-lg:flex justify-between items-center'>
 							{addressData.map((item, index) => (
@@ -30,7 +28,7 @@ const Contact = ({}: Props) => {
 						</div>
 					</div>
 					<div className='w-full overflow-y-scroll py-6.5'>
-						<p className='text-xl mb-2 xs:text-2xl sm:text-2xl md:text-[38px] font-semibold text-[#132238] lg:hidden text-center'>
+						<p className='lg:hidden section-title text-center'>
 							Contact with me
 						</p>
 						<Form />

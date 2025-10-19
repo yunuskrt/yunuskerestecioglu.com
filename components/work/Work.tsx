@@ -6,9 +6,9 @@ const Work = () => {
 	return (
 		<section className='py-20 px-10 overflow-x-scroll' id='work'>
 			<div className='max-w-screen-md mx-auto text-center'>
-				<h2 className='text-4xl font-bold mb-4'>Work</h2>
+				<h2 className='section-title'>Work</h2>
 
-				<p className='text-lg text-gray-400'>
+				<p className='text-lg text-info-color'>
 					My journey so far in the industry and the milestones I've achieved.
 				</p>
 			</div>

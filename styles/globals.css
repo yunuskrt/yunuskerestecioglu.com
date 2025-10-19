@@ -1,10 +1,6 @@
 @import "tailwindcss";
 @plugin "daisyui";
 
-@plugin "daisyui" {
-  themes: light --default, dark --prefersdark, cupcake;
-}
-
 * {
   transition-property: all;
   transition-timing-function: var(--tw-ease,
@@ -15,36 +11,34 @@
 }
 
 @theme {
-  --breakpoint-xxs: 21.25rem;
-  /* COMMENT: 340px */
-  --breakpoint-xs: 23.125rem;
-  /* COMMENT: 363px */
-  --breakpoint-xxl: 82.5rem;
-  /* COMMENT: 1320px */
-  --color-picto-primary: skyblue;
-  /*9929fb*/
-  --color-picto-primary-dark: #650fa0;
-  --color-soft-white: #f0f1f3;
-  --color-soft-dark: #87909d;
+  --breakpoint-xxs: 21.25rem; /* 340px */
+  --breakpoint-xs: 23.125rem; /* 363px */
+  --breakpoint-xxl: 82.5rem; /* 1320px */
+
+  --color-content-color: #1e2939; /* gray800 */
+  --color-date-color: #99a1af; /* gray400 */
+  --color-hover-color: #f0f1f3;
+  --color-info-color: #99a1af; /* gray400 */
+  --color-primary-color: #00bc7d; /* emerald500 */
+  --color-primary-label-color: #f6f3f4; /* gray100 */
+  --color-secondary-color: #c4b4ff; /* violet300 */
+  --color-secondary-label-color: #ecfdf5; /* emerald50 */
+  --color-shadow-color: #ebe6e7; /* gray200 */
 }
 
-.btn-primary {
-  @apply bg-picto-primary border-0 text-white hover:scale-[102%] hover:bg-picto-primary-dark transition-all duration-500;
+.bg-highlight {
+  background: linear-gradient(to top, var(--color-primary-color), transparent 40%);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  padding-left: 2px;
+  padding-right: 2px;
 }
-
-.content {
-  @apply max-xxl:w-full xxl:max-w-[1320px] xxl:mx-auto;
+.bg-icon-gradient {
+  background: linear-gradient(to bottom right,
+      var(--color-secondary-color),
+      var(--color-primary-color));
 }
-
-.section-title {
-  @apply md:font-semibold text-3xl sm:text-4xl md:text-5xl font-medium;
-}
-
-.center {
-  @apply flex justify-center items-center;
-}
-
-.introduction-profile-background {
+.bg-introduction-profile {
   background: radial-gradient(circle at 12% 100%,
       #ffe2b0f5 1% 5px,
       transparent 15%),
@@ -54,18 +48,24 @@
     radial-gradient(circle at center right, #c4f5e9b2 2%, transparent 35%);
   /* center right */
 }
-
-.projects-background {
+.bg-projects{
   background: radial-gradient(circle at -10% 0%, #da4df166 1%, transparent 25%),
-    radial-gradient(circle at 110% 30%, #c4f5e9b2 5%, transparent 25%);
+      radial-gradient(circle at 110% 30%, #c4f5e9b2 5%, transparent 25%);
+}
+.btn-primary {
+  @apply bg-secondary-color border-0 text-white hover:scale-[102%] hover:bg-primary-color transition-all duration-500;
 }
 
-
-#testimonialSwiper .swiper-pagination {
-  position: relative;
-  margin-top: 50px;
+.content {
+  @apply max-xxl:w-full xxl:max-w-[1320px] xxl:mx-auto;
+}
+.section-title {
+  @apply md:font-semibold text-3xl sm:text-4xl md:text-5xl font-medium pb-6;
 }
 
+.swiper-pagination-bullet {
+  background-color: #717377;
+}
 .swiper-pagination-bullet-active {
   background-color: #210c33 !important;
   width: 30px;
@@ -73,15 +73,14 @@
   border-radius: 100px;
   transition: 0.4s;
 }
-
-.swiper-pagination-bullet {
-  background-color: #717377;
+#testimonialSwiper .swiper-pagination {
+  position: relative;
+  margin-top: 50px;
 }
-
-.bg-highlight {
-  background: linear-gradient(to top, #ffc8c8 40%, transparent 40%);
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  padding-left: 2px;
-  padding-right: 2px;
+@layer base {
+  :root:has(.modal-open, .modal[open], .modal:target, .modal-toggle:checked, .drawer:not(.drawer-open) > .drawer-toggle:checked) {
+    @supports (color: color-mix(in lab, red, red)) {
+      --root-bg: initial !important;
+    }
+  }
 }

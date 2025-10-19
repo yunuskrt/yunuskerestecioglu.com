@@ -11,13 +11,13 @@ const Education = ({ edu, index, total }: Props) => {
 	return (
 		<li onMouseOver={() => setHover(true)} onMouseOut={() => setHover(false)}>
 			{/* Top line */}
-			{index !== 0 && <hr className='bg-gray-300' />}
+			{index !== 0 && <hr className='bg-shadow-color' />}
 
 			{/* Icon */}
 			<div className='timeline-middle'>
 				<div
 					className={`w-10 h-10 rounded-full flex items-center justify-center ${
-						hover ? 'bg-picto-primary' : 'bg-purple-600'
+						hover ? 'bg-secondary-color' : 'bg-icon-gradient'
 					}  text-white shadow-md`}
 				>
 					<edu.icon className='w-5 h-5' />
@@ -27,8 +27,8 @@ const Education = ({ edu, index, total }: Props) => {
 			{/* Card */}
 			<div className='timeline-end mb-10 w-full'>
 				<div
-					className='card bg-base-100 shadow-lg rounded-xl hover:drop-shadow-2xl shadow-gray-300 ease-out
-					duration-1000 border border-gray-200 h-full'
+					className='card bg-base-100 shadow-lg rounded-xl hover:drop-shadow-2xl shadow-shadow-color ease-out
+					duration-1000 border border-shadow-color h-full'
 				>
 					<div className='card-body p-5 flex flex-col h-full'>
 						<a
@@ -37,16 +37,16 @@ const Education = ({ edu, index, total }: Props) => {
 							target='_blank'
 						>
 							{edu.title}
-							<span className='absolute left-0 bottom-0 h-0.5 w-full bg-gray-800 scale-x-0 duration-300 group-hover:scale-x-100'></span>
+							<span className='absolute left-0 bottom-0 h-0.5 w-full bg-content-color scale-x-0 duration-300 group-hover:scale-x-100'></span>
 						</a>
-						<p className='text-sm text-gray-500'>{edu.date}</p>
-						<p className='text-sm text-gray-600'>{edu.subtitle}</p>
+						<p className='text-sm text-date-color'>{edu.date}</p>
+						<p className='text-sm text-content-color'>{edu.subtitle}</p>
 					</div>
 				</div>
 			</div>
 
 			{/* Bottom line */}
-			{index !== total - 1 && <hr className='bg-gray-300' />}
+			{index !== total - 1 && <hr className='bg-shadow-color' />}
 		</li>
 	)
 }

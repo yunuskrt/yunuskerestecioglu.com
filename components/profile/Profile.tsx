@@ -3,7 +3,7 @@ import Image from 'next/image'
 import { FaDownload } from 'react-icons/fa6'
 import { Link } from 'react-scroll'
 
-import profilePhoto from '@/public/images/profile_photo.jpeg'
+import profilePhoto from '@/public/profile_photo.jpeg'
 import SocialMedia from '@/components/socialMedia/SocialMedia'
 
 type Props = {}
@@ -17,7 +17,7 @@ const Profile = ({}: Props) => {
 				<div className='xxl:max-w-106 w-auto h-auto xxl:max-h-126'>
 					<div className='max-w-106 h-117 object-fill overflow-hidden rounded-xl'>
 						<Image
-							className='bg-soft-white h-[120%] object-cover'
+							className='bg-hover-color h-[120%] object-cover'
 							src={profilePhoto}
 							alt=''
 						/>
@@ -25,7 +25,7 @@ const Profile = ({}: Props) => {
 
 					<div className='relative bottom-9'>
 						<div className='flex justify-center'>
-							<div className='px-6 max-w-66 py-3 z-50 text-center bg-white rounded-[4px] center shadow-2xl drop-shadow-2xl shadow-white'>
+							<div className='px-6 max-w-66 py-3 z-50 text-center bg-white rounded-[4px] flex justify-center items-center shadow-2xl drop-shadow-2xl shadow-white'>
 								<SocialMedia />
 							</div>
 						</div>
@@ -59,7 +59,7 @@ const Profile = ({}: Props) => {
 						href='/ykerestecioglu_cv.pdf'
 						target='_blank'
 						rel='noreferrer'
-						className='btn xxs:btn-lg px-6 max-xs:px-2 xxs:py-3 hover:border-picto-primary bg-white duration-300 transition-all hover:text-picto-primary  ms-4 text-xs xxs:text-[14px] sm:text-[16px]'
+						className='btn xxs:btn-lg px-6 max-xs:px-2 xxs:py-3 hover:border-secondary-color bg-white duration-300 transition-all hover:text-secondary-color  ms-4 text-xs xxs:text-[14px] sm:text-[16px]'
 					>
 						<FaDownload /> Download CV
 					</a>
