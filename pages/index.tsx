@@ -1,4 +1,5 @@
 import React from 'react'
+import { GetStaticPropsContext } from 'next'
 import Profile from '@/components/profile/Profile'
 import About from '@/components/about/About'
 import Work from '@/components/work/Work'
@@ -26,3 +27,11 @@ const Home = () => {
 }
 
 export default Home
+
+export async function getStaticProps({ locale }: GetStaticPropsContext) {
+	return {
+		props: {
+			messages: (await import(`../messages/${locale}.json`)).default,
+		},
+	}
+}

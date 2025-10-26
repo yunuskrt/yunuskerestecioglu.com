@@ -1,8 +1,8 @@
-import { useEffect, useState } from 'react'
+import React, { useEffect, useState } from 'react'
+import { useTranslations } from 'next-intl'
 import Logo from './Logo'
 import { Link } from 'react-scroll'
-
-import { headerNavItems } from '@/utils/constants'
+import LocaleSwitcher from './LocaleSwitcher'
 
 const handleMenuClick = () => {
 	if (document.activeElement instanceof HTMLElement) {
@@ -10,27 +10,11 @@ const handleMenuClick = () => {
 	}
 }
 
-const menu = headerNavItems.map((item) => (
-	<li key={item.id} onMouseDown={(e) => e.preventDefault()}>
-		<Link
-			onClick={handleMenuClick}
-			to={item.url.toLowerCase()}
-			smooth={true}
-			duration={1000}
-			spy={true}
-			offset={-140}
-			className={`hover:text-secondary-color px-5 py-3 mx-1`}
-			activeClass='bg-primary-color text-white'
-		>
-			{item.name}
-		</Link>
-	</li>
-))
-
 type Props = {}
 const NavBar = ({}: Props) => {
-	const [position, setPosition] = useState(0)
+	const t = useTranslations('Navbar')
 
+	const [position, setPosition] = useState(0)
 	useEffect(() => {
 		const handleScroll = () => {
 			setPosition(window.scrollY)
@@ -40,6 +24,29 @@ const NavBar = ({}: Props) => {
 			window.removeEventListener('scroll', handleScroll)
 		}
 	}, [])
+
+	const navItems = [
+		{ name: t('home'), url: 'home' },
+		{ name: t('about'), url: 'about' },
+		{ name: t('work'), url: 'work' },
+		{ name: t('projects'), url: 'projects' },
+	]
+	const menu = navItems.map((nav, index) => (
+		<li key={index} onMouseDown={(e) => e.preventDefault()}>
+			<Link
+				onClick={handleMenuClick}
+				to={nav.url.toLowerCase()}
+				smooth={true}
+				duration={1000}
+				spy={true}
+				offset={-140}
+				className={`hover:text-secondary-color px-5 py-3 mx-1`}
+				activeClass='bg-primary-color text-white'
+			>
+				{nav.name}
+			</Link>
+		</li>
+	))
 
 	return (
 		<div
@@ -102,9 +109,10 @@ const NavBar = ({}: Props) => {
 							smooth={true}
 							duration={900}
 						>
-							Contact
+							{t('contact')}
 						</Link>
 					</p>
+					<LocaleSwitcher />
 				</div>
 			</div>
 		</div>

@@ -1,0 +1,57 @@
+{
+  "Profile": {
+    "greeting": "Bonjour, je suis",
+    "description": "Je suis un <highlight>Ingénieur Logiciel</highlight> et un <highlight>Développeur Full-stack</highlight> basé à Istanbul, Turquie. J'aime créer des applications.",
+    "projectsBtn": "Mes Projets",
+    "cvBtn": "Télécharger le CV"
+  },
+  "About": {
+    "title": "À propos",
+    "description": "Mon parcours éducatif et les compétences techniques que j'ai acquises au fil des ans."
+  },
+  "Work": {
+    "title": "Travail",
+    "description": "Mon parcours jusqu'à présent dans l'industrie et les étapes que j'ai franchies.",
+    "moreLabel": "Plus",
+    "seeMore": "Voir plus"
+  },
+  "Projects": {
+    "title": "Projets",
+    "description": "Voici quelques-uns de mes projets récents mettant en valeur mes compétences et mon expérience.",
+    "moreLabel": "Plus",
+    "seeMore": "Voir plus",
+    "repoLinks": "Dépôts"
+  },
+  "Contact": {
+    "title": "Contactez-moi",
+    "nameInput": "Nom",
+    "emailInput": "Email",
+    "locationInput": "Emplacement",
+    "subjectInput": "Sujet",
+    "messageInput": "Message",
+    "submitBtn": "Soumettre",
+    "addressTitle": "Adresse",
+    "addressDescription": "Istanbul, Turquie",
+    "emailTitle": "Mon Email",
+    "emailDescription": "yunuskrt@gmail.com",
+    "phoneTitle": "Appelez-moi",
+    "phoneDescription": "+90 534 798 06 73",
+    "successMsg": "Message envoyé avec succès!",
+    "errorMsg": "Échec de l'envoi du message. Veuillez réessayer plus tard."
+  },
+  "Navbar": {
+    "home": "Accueil",
+    "about": "À propos",
+    "work": "Travail",
+    "projects": "Projets",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "home": "Accueil",
+    "about": "À propos",
+    "work": "Travail",
+    "projects": "Projets",
+    "contact": "Contact"
+  }
+}
+    

@@ -1,8 +1,11 @@
 import React from 'react'
+import { useTranslations } from 'next-intl'
+import { useRouter } from 'next/router'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import { Pagination } from 'swiper/modules'
 import Project from './Project'
 import { projectsData } from '@/utils/constants'
+import { ProjectType } from '@/utils/types'
 
 // Breakpoints for swiperJS
 const custom_breakpoints = {
@@ -21,13 +24,15 @@ const custom_breakpoints = {
 }
 type Props = {}
 const Projects = ({}: Props) => {
+	const t = useTranslations('Projects')
+	const { locale } = useRouter()
+	const projects: ProjectType[] = projectsData[locale as 'en' | 'tr' | 'fr']
 	return (
 		<div className='content py-25 px-2 relative' id='projects'>
 			<div className='max-w-135 text-center mx-auto pb-17.5'>
-				<p className='section-title'>Projects</p>
+				<p className='section-title'>{t('title')}</p>
 				<p className='text-xs xs:text-[16px] md:text-lg text-info-color'>
-					Here are some of my recent projects showcasing my skills and
-					experience.
+					{t('description')}
 				</p>
 			</div>
 			<Swiper
@@ -36,7 +41,7 @@ const Projects = ({}: Props) => {
 				pagination={{ clickable: true }}
 				modules={[Pagination]}
 			>
-				{projectsData?.map((data, index) => (
+				{projects?.map((data, index) => (
 					<SwiperSlide
 						key={index}
 						className='mb-10' /* pagination margin bottom to 40px */

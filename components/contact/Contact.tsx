@@ -1,12 +1,31 @@
 import React from 'react'
+import { useTranslations } from 'next-intl'
 import Address from './Address'
 import Form from './Form'
 import SocialMedia from '@/components/socialMedia/SocialMedia'
-
-import { addressData } from '@/utils/constants'
+import { FaLocationDot } from 'react-icons/fa6'
+import { FaEnvelope, FaPhone } from 'react-icons/fa'
 
 type Props = {}
 const Contact = ({}: Props) => {
+	const t = useTranslations('Contact')
+	const addressData = [
+		{
+			icon: FaLocationDot,
+			title: t('addressTitle'),
+			description: t('addressDescription'),
+		},
+		{
+			icon: FaEnvelope,
+			title: t('emailTitle'),
+			description: t('emailDescription'),
+		},
+		{
+			icon: FaPhone,
+			title: t('phoneTitle'),
+			description: t('phoneDescription'),
+		},
+	]
 	return (
 		<div className='relative -bottom-15 -mt-15 z-10 px-2'>
 			<div
@@ -16,7 +35,7 @@ const Contact = ({}: Props) => {
 				<div className='flex flex-col-reverse lg:gap-5 xl:gap-25.75 lg:flex-row justify-between'>
 					<div>
 						<div>
-							<p className='max-lg:hidden section-title'>Contact with me</p>
+							<p className='max-lg:hidden section-title'>{t('title')}</p>
 						</div>
 						<div className='my-8.75 sm:max-lg:flex justify-between items-center'>
 							{addressData.map((item, index) => (
@@ -28,9 +47,7 @@ const Contact = ({}: Props) => {
 						</div>
 					</div>
 					<div className='w-full overflow-y-scroll py-6.5'>
-						<p className='lg:hidden section-title text-center'>
-							Contact with me
-						</p>
+						<p className='lg:hidden section-title text-center'>{t('title')}</p>
 						<Form />
 					</div>
 				</div>

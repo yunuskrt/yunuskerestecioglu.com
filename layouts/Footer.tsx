@@ -1,13 +1,20 @@
 import React from 'react'
+import { useTranslations } from 'next-intl'
 import { Link } from 'react-scroll'
 import Logo from './Logo'
-/* Footer navLinks */
-import { footerNavItems } from '@/utils/constants'
 
 const copyrightYear = new Date().getFullYear()
 
 type Props = {}
 const Footer = ({}: Props) => {
+	const t = useTranslations('Footer')
+	const navItems = [
+		{ name: t('home'), url: 'Home' },
+		{ name: t('about'), url: 'About' },
+		{ name: t('work'), url: 'Work' },
+		{ name: t('projects'), url: 'Projects' },
+		{ name: t('contact'), url: 'Contact' },
+	]
 	return (
 		<div className='pt-25 md:pt-35 pb-15 md:pb-25 content max-2xl:px-3'>
 			<div className='flex max-md:flex-col justify-between mx-0 items-center h-full w-full text-neutral-200'>
@@ -18,9 +25,9 @@ const Footer = ({}: Props) => {
 					</p>
 				</a>
 				<div className='mx-7 max-md:my-7 text-center'>
-					{footerNavItems.map((item) => (
+					{navItems.map((item, index) => (
 						<Link
-							key={item.id}
+							key={index}
 							className='mx-2 group inline-block relative w-fit text-[12px] sm:text-[16px]'
 							href={`#${item.url.toLowerCase()}`}
 							to={item.url.toLowerCase()}

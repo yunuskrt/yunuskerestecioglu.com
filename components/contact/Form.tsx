@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { useTranslations } from 'next-intl'
 import axios from 'axios'
 import { VscSend } from 'react-icons/vsc'
 
@@ -7,6 +8,7 @@ const commonClass =
 
 type Props = {}
 const Form = ({}: Props) => {
+	const t = useTranslations('Contact')
 	const [toast, setToast] = useState<{
 		show: boolean
 		type: 'success' | 'error' | ''
@@ -32,7 +34,7 @@ const Form = ({}: Props) => {
 					// prevent refresh
 					e.preventDefault()
 					// get form data
-					const form = e.currentTarget // event.target kaydediliyor
+					const form = e.currentTarget
 					const formData = new FormData(form)
 					const contactData = Object.fromEntries(formData.entries())
 					// send mail
@@ -40,7 +42,7 @@ const Form = ({}: Props) => {
 						setLoading(true)
 						await axios.post('/api/v1/mail', contactData)
 						// show success alert
-						alertToast('success', 'Message sent successfully!')
+						alertToast('success', t('successMsg'))
 					} catch (error) {
 						// show error alert
 						alertToast(
@@ -57,35 +59,35 @@ const Form = ({}: Props) => {
 				<input
 					name='name'
 					type='text'
-					placeholder='Name*'
+					placeholder={`${t('nameInput')}*`}
 					className={`${commonClass}`}
 					required
 				/>
 				<input
 					name='email'
 					type='email'
-					placeholder='Email*'
+					placeholder={`${t('emailInput')}*`}
 					className={`${commonClass}`}
 					required
 				/>
 				<input
 					name='location'
 					type='text'
-					placeholder='Location*'
+					placeholder={`${t('locationInput')}*`}
 					className={`${commonClass}`}
 					required
 				/>
 				<input
 					name='subject'
 					type='text'
-					placeholder='Subject*'
+					placeholder={`${t('subjectInput')}*`}
 					className={`${commonClass}`}
 					required
 				/>
 				<textarea
 					rows={4}
 					name='message'
-					placeholder='Message*'
+					placeholder={`${t('messageInput')}*`}
 					className={`${commonClass}`}
 					required
 				/>
@@ -96,7 +98,7 @@ const Form = ({}: Props) => {
 					} rounded-sm mt-5 text-[13px] md:text-[16px] w-fit font-semibold lg:mt-12.5 p-2 md:px-4`}
 					disabled={loading}
 				>
-					Submit <VscSend />
+					{t('submitBtn')} <VscSend />
 				</button>
 			</form>
 			{toast.show && (

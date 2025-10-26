@@ -1,0 +1,57 @@
+{ 
+  "Profile": {
+    "greeting": "Hello, I'm",
+    "description": "I'm a <highlight>Software Engineer</highlight> and <highlight>Full-stack Developer</highlight> based in Istanbul, Turkey. I love building applications.",
+    "projectsBtn": "My Projects",
+    "cvBtn": "Download CV"
+  },
+  "About": {
+    "title": "About",
+    "description": "My educational background and the technical skills I've acquired over the years."
+  },
+  "Work": {
+    "title": "Work",
+    "description": "My journey so far in the industry and the milestones I've achieved.",
+    "moreLabel": "More",
+    "seeMore": "See More"
+  },
+  "Projects": {
+    "title": "Projects",
+    "description": "Here are some of my recent projects showcasing my skills and experience.",
+    "moreLabel": "More",
+    "seeMore": "See More",
+    "repoLinks": "Repositories"
+  },
+  "Contact": {
+    "title": "Contact with Me",
+    "nameInput": "Name",
+    "emailInput": "Email",
+    "locationInput": "Location",
+    "subjectInput": "Subject",
+    "messageInput": "Message",
+    "submitBtn": "Submit",
+    "addressTitle": "Address",
+    "addressDescription": "Istanbul, Turkey",
+    "emailTitle": "My Email",
+    "emailDescription": "yunuskrt@gmail.com",
+    "phoneTitle": "Call Me Now",
+    "phoneDescription": "+90 534 798 06 73",
+    "successMsg": "Message sent successfully!",
+    "errorMsg": "Failed to send message. Please try again later."
+  },
+  "Navbar": {
+    "home": "Home",
+    "about": "About",
+    "work": "Work",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "Footer": {
+    "home": "Home",
+    "about": "About",
+    "work": "Work",
+    "projects": "Projects",
+    "contact": "Contact"
+  }
+}
+    

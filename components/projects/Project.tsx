@@ -1,4 +1,5 @@
 import React, { useRef } from 'react'
+import { useTranslations } from 'next-intl'
 import { ProjectType } from '@/utils/types'
 import { BsArrowUp } from 'react-icons/bs'
 import ProjectModal from './ProjectModal'
@@ -8,6 +9,7 @@ type Props = {
 }
 
 const Project = ({ project }: Props) => {
+	const t = useTranslations('Projects')
 	const maxKeywords = 4
 	const keywordsToShow = project.keywords.slice(0, maxKeywords)
 	const remaining = project.keywords.length - maxKeywords
@@ -44,7 +46,7 @@ const Project = ({ project }: Props) => {
 
 					{remaining > 0 && (
 						<span className='text-info-color text-xs font-medium'>
-							+{remaining} more
+							+{remaining} {t('moreLabel')}
 						</span>
 					)}
 				</div>
@@ -64,7 +66,7 @@ const Project = ({ project }: Props) => {
 						) : project.links.length > 1 ? (
 							<div className='dropdown dropdown-hover dropdown-top'>
 								<span className='group cursor-pointer text-sm text-primary-color hover:text-black transition-colors duration-300'>
-									Repositories
+									{t('repoLinks')}
 									<BsArrowUp className='inline-block ms-1 transition-transform duration-300 group-hover:-translate-y-1' />
 								</span>
 								<ul className='menu dropdown-content bg-base-100 rounded-box z-50 w-52 p-2 shadow'>
@@ -90,7 +92,7 @@ const Project = ({ project }: Props) => {
 							modalRef.current?.showModal()
 						}}
 					>
-						See More
+						{t('seeMore')}
 						<BsArrowUp className='inline-block ms-1 transition-transform duration-300 group-hover:-translate-y-1' />
 					</span>
 					<ProjectModal project={project} ref={modalRef} />

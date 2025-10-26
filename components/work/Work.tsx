@@ -1,27 +1,33 @@
 import React from 'react'
-import { workData } from '@/utils/constants'
+import { useRouter } from 'next/router'
+import { useTranslations } from 'next-intl'
 import Company from './Company'
+import { workData } from '@/utils/constants'
+import { WorkType } from '@/utils/types'
 
-const Work = () => {
+type Props = {}
+const Work = ({}: Props) => {
+	const t = useTranslations('Work')
+	const { locale } = useRouter()
+
+	const works: WorkType[] = workData[locale as 'en' | 'tr' | 'fr']
 	return (
 		<section className='py-20 px-10 overflow-x-scroll' id='work'>
 			<div className='max-w-screen-md mx-auto text-center'>
-				<h2 className='section-title'>Work</h2>
+				<h2 className='section-title'>{t('title')}</h2>
 
-				<p className='text-lg text-info-color'>
-					My journey so far in the industry and the milestones I've achieved.
-				</p>
+				<p className='text-lg text-info-color'>{t('description')}</p>
 			</div>
 			{/* <Timeline /> */}
 			<>
 				{/* Mobile - Vertical */}
 				<ul className='timeline timeline-compact timeline-vertical md:hidden'>
-					{workData.map((job, index) => (
+					{works.map((job, index) => (
 						<Company
 							key={index}
 							job={job}
 							index={index}
-							total={workData.length}
+							total={works.length}
 							isHorizontal={false}
 						/>
 					))}
@@ -29,12 +35,12 @@ const Work = () => {
 
 				{/* Desktop - Horizontal */}
 				<ul className='hidden md:flex timeline timeline-compact timeline-horizontal mt-10 items-stretch'>
-					{workData.map((job, index) => (
+					{works.map((job, index) => (
 						<Company
 							key={index}
 							job={job}
 							index={index}
-							total={workData.length}
+							total={works.length}
 							isHorizontal={true}
 						/>
 					))}

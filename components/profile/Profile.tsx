@@ -1,4 +1,5 @@
 import React from 'react'
+import { useTranslations } from 'next-intl'
 import Image from 'next/image'
 import { FaDownload } from 'react-icons/fa6'
 import { Link } from 'react-scroll'
@@ -8,6 +9,7 @@ import SocialMedia from '@/components/socialMedia/SocialMedia'
 
 type Props = {}
 const Profile = ({}: Props) => {
+	const t = useTranslations('Profile')
 	return (
 		<div
 			className={` mx-2 xxl:mx-0.1 -bottom-20 lg:-bottom-28 z-10 rounded-2xl  drop-shadow-2xl max-xl:mb-5 shadow-white xl:p-28 lg:p-20 md:p-16 sm:p-10 p-4`}
@@ -33,16 +35,18 @@ const Profile = ({}: Props) => {
 				</div>
 
 				<div className='max-sm:w-full w-[33rem]'>
-					<p className='text-3xl xxs:text-4xl sm:max-xl:text-5xl xl:text-6xl font-semibold w-full'>
-						Hello, I’m
+					<p className='text-3xl xxs:text-4xl sm:max-xl:text-5xl xl:text-5xl font-semibold w-full '>
+						{t('greeting')}
 						<span className='text-nowrap shrink-0 inline-block w-full'>
 							Yunus Kerestecioglu
 						</span>
 					</p>
 					<p className='text-xs xxs:text-lg lg:text-[18px] my-6'>
-						I'm a <span className='bg-highlight'>Software Engineer</span> and{' '}
-						<span className='bg-highlight'>Full-stack Developer</span> based in
-						Istanbul, Turkey. I love building applications.
+						{t.rich('description', {
+							highlight: (chunks) => (
+								<span className='bg-highlight'>{chunks}</span>
+							),
+						})}
 					</p>
 					<Link
 						className='btn xxs:btn-lg px-6 max-xs:px-2 xxs:py-3 btn-primary text-xs xxs:text-[14px] sm:text-[16px]'
@@ -53,7 +57,7 @@ const Profile = ({}: Props) => {
 						spy={true}
 						offset={-140}
 					>
-						My Projects
+						{t('projectsBtn')}
 					</Link>
 					<a
 						href='/ykerestecioglu_cv.pdf'
@@ -61,7 +65,7 @@ const Profile = ({}: Props) => {
 						rel='noreferrer'
 						className='btn xxs:btn-lg px-6 max-xs:px-2 xxs:py-3 hover:border-secondary-color bg-white duration-300 transition-all hover:text-secondary-color  ms-4 text-xs xxs:text-[14px] sm:text-[16px]'
 					>
-						<FaDownload /> Download CV
+						<FaDownload /> {t('cvBtn')}
 					</a>
 				</div>
 			</div>

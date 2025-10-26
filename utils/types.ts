@@ -7,7 +7,6 @@ export type AddressType = {
 }
 
 export type EducationType = {
-	id: number
 	title: string
 	subtitle: string
 	date: string

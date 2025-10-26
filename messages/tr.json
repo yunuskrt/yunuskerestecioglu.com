@@ -1,0 +1,56 @@
+{
+  "Profile": {
+    "greeting": "Merhaba, ben",
+    "description": "İstanbul, Türkiye'de yaşayan bir <highlight>Yazılım Mühendisiyim</highlight> ve <highlight>Full-stack Geliştiricisiyim</highlight>. Uygulama geliştirmeyi seviyorum.",
+    "projectsBtn": "Projelerim",
+    "cvBtn": "CV İndir"
+  },
+  "About": {
+    "title": "Hakkında",
+    "description": "Eğitim geçmişim ve edindiğim teknik beceriler."
+  },
+  "Work": {
+    "title": "İş Deneyimi",
+    "description": "Sektördeki yolculuğum ve elde ettiğim dönüm noktaları.",
+    "moreLabel": "Fazla",
+    "seeMore": "Daha Fazla"
+  },
+  "Projects": {
+    "title": "Projeler",
+    "description": "Becerilerimi ve deneyimlerimi sergileyen bazı son projelerim.",
+    "moreLabel": "Fazla",
+    "seeMore": "Daha Fazla",
+    "repoLinks": "Repolar"  
+  },
+  "Contact": {
+    "title": "İletişim",
+    "nameInput": "İsim",
+    "emailInput": "Email",
+    "locationInput": "Konum",
+    "subjectInput": "Konu",
+    "messageInput": "Mesaj",
+    "submitBtn": "Gönder",
+    "addressTitle": "Adres",
+    "addressDescription": "Istanbul, Türkiye",
+    "emailTitle": "Email",
+    "emailDescription": "yunuskrt@gmail.com",
+    "phoneTitle": "Telefon",
+    "phoneDescription": "+90 534 798 06 73",
+    "successMsg": "Mesaj başarıyla gönderildi!",
+    "errorMsg": "Mesaj gönderilemedi. Lütfen daha sonra tekrar deneyin."
+  },
+  "Navbar": {
+    "home": "Ana Sayfa",
+    "about": "Hakkında",
+    "work": "İş Deneyimi",
+    "projects": "Projeler",
+    "contact": "İletişim"
+  },
+  "Footer": {
+    "home": "Ana Sayfa",
+    "about": "Hakkında",
+    "work": "İş Deneyimi",
+    "projects": "Projeler",
+    "contact": "İletişim"
+  }
+}

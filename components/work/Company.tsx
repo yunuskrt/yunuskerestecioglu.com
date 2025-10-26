@@ -1,4 +1,6 @@
 import React, { useState, useRef } from 'react'
+import { useTranslations } from 'next-intl'
+
 import { WorkType } from '@/utils/types'
 import { FaCheckCircle } from 'react-icons/fa'
 import { BsArrowUp } from 'react-icons/bs'
@@ -12,6 +14,8 @@ type Props = {
 }
 
 const Company = ({ job, index, total, isHorizontal }: Props) => {
+	const t = useTranslations('Work')
+
 	const [hover, setHover] = useState(false)
 	const modalRef = useRef<HTMLDialogElement>(null)
 	const maxKeywords = 4
@@ -81,7 +85,7 @@ const Company = ({ job, index, total, isHorizontal }: Props) => {
 								))}
 								{remaining > 0 && (
 									<span className='text-info-color text-xs font-medium'>
-										+{remaining} more
+										+{remaining} {t('moreLabel')}
 									</span>
 								)}
 							</div>
@@ -92,7 +96,7 @@ const Company = ({ job, index, total, isHorizontal }: Props) => {
 										modalRef.current?.showModal()
 									}}
 								>
-									See More
+									{t('seeMore')}
 									<BsArrowUp className='inline-block ms-1 transition-transform duration-300 group-hover:-translate-y-1' />
 								</span>
 								<CompanyModal job={job} ref={modalRef} />
