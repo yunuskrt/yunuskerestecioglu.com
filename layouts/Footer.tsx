@@ -19,7 +19,7 @@ const Footer = ({}: Props) => {
 		<div className='pt-25 md:pt-35 pb-15 md:pb-25 content max-2xl:px-3'>
 			<div className='flex max-md:flex-col justify-between mx-0 items-center h-full w-full text-neutral-200'>
 				<a href='#' className='flex items-center border-0'>
-					<Logo width={50} height={50} className='rounded-lg' />
+					<Logo className='w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 lg:w-12 lg:h-12 rounded-lg' />
 					<p className='text-3xl sm:text-[32px] my-auto ms-[12px] font-semibold'>
 						yunuskerestecioglu
 					</p>

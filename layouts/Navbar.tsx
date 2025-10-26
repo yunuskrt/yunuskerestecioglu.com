@@ -59,7 +59,7 @@ const NavBar = ({}: Props) => {
 			<div className='navbar flex justify-between mx-auto content'>
 				<div className='flex items-center justify-between'>
 					<div className='dropdown'>
-						<div tabIndex={0} role='button' className='btn btn-ghost lg:hidden'>
+						<div tabIndex={0} role='button' className='btn btn-ghost xl:hidden'>
 							<svg
 								xmlns='http://www.w3.org/2000/svg'
 								className='h-5 w-5'
@@ -77,7 +77,7 @@ const NavBar = ({}: Props) => {
 						</div>
 						<ul
 							tabIndex={0}
-							className={`menu menu-lg dropdown-content rounded-box z-1 mt-3 w-lvw p-2 shadow font-semibold flex-nowrap bg-white text-black`}
+							className={`menu menu-lg dropdown-content rounded-box z-10 mt-2 w-[90vw] p-2 shadow font-semibold bg-white text-black`}
 						>
 							{menu}
 						</ul>
@@ -90,22 +90,23 @@ const NavBar = ({}: Props) => {
 						duration={900}
 						className='flex items-center border-0 lg:max-xxl:ps-5'
 					>
-						<Logo width={50} height={50} className='rounded-lg' />
-						<p className='text-sm xs:text-lg sm:text-[32px] my-auto ms-[12px] font-semibold'>
+						{/* <Logo width={50} height={50} className='rounded-lg' /> */}
+						<Logo className='w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 lg:w-12 lg:h-12 rounded-lg' />
+						<p className='text-sm xs:text-m sm:text-[32px] my-auto ms-[6px] font-semibold'>
 							yunuskerestecioglu
 						</p>
 					</Link>
 				</div>
 
-				<div className='lg:flex items-center'>
-					<ul className='hidden lg:flex menu menu-horizontal text-[16px] font-medium md:shrink-0'>
+				<div className='flex items-center'>
+					<ul className='hidden xl:flex menu menu-horizontal text-[16px] font-medium md:shrink-0'>
 						{menu}
 					</ul>
 					<p className=''>
 						<Link
-							className='btn btn-sm xs:btn-md sm:btn-lg btn-primary'
+							className='btn btn-[2px] btn-xs sm:btn-md md:btn-lg btn-primary'
 							href='#contact'
-							to={`contact`}
+							to='contact'
 							smooth={true}
 							duration={900}
 						>

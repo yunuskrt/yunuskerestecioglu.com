@@ -35,9 +35,9 @@ const Profile = ({}: Props) => {
 				</div>
 
 				<div className='max-sm:w-full w-[33rem]'>
-					<p className='text-3xl xxs:text-4xl sm:max-xl:text-5xl xl:text-5xl font-semibold w-full '>
+					<p className='text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-semibold w-full'>
 						{t('greeting')}
-						<span className='text-nowrap shrink-0 inline-block w-full'>
+						<span className='text-nowrap inline-block w-full shrink-0'>
 							Yunus Kerestecioglu
 						</span>
 					</p>
