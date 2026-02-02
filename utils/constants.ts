@@ -9,11 +9,6 @@ export const socialIcons = [
 	},
 	{ icon: FaGithub, link: 'https://github.com/yunuskrt' },
 	{ icon: SiLeetcode, link: 'https://leetcode.com/u/ykerestecioglu/' },
-	{ icon: FaLetterboxd, link: 'https://letterboxd.com/yunuskrt/' },
-	{
-		icon: FaSpotify,
-		link: 'https://open.spotify.com/user/r9xmlh7mrnvsmbf2q25q4lkfc',
-	},
 ]
 
 // Education
